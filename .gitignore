@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Coursework credentials
+.env
+.env.*
+!.env.example
+local.settings.json
+.streamlit/secrets.toml
+kaggle.json
+*.pem
+*.key
+
+# Original dataset
+data/raw/*
+
+# macOS system files
+.DS_Store
